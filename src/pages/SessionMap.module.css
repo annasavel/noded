@@ -1,0 +1,405 @@
+.page { min-height: 100vh; background: var(--bg); }
+
+.topBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 48px;
+}
+
+.connectBtn {
+  background: transparent;
+  border: 1px solid #252525;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 22px;
+  font-family: var(--font);
+  font-weight: 700;
+  color: #252525;
+  cursor: pointer;
+  transition: all 0.15s;
+  min-width: 220px;
+}
+.connectBtn:hover { background: rgba(37,37,37,0.06); }
+.connectBtnActive {
+  background: #252525;
+  color: #ECECEC;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 22px;
+  font-family: var(--font);
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  min-width: 180px;
+}
+.connectBtnActive:hover { opacity: 0.85; }
+
+.addToMapBtn {
+  background: #252525;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 22px;
+  font-family: var(--font);
+  font-weight: 700;
+  color: #ECECEC;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  min-width: 180px;
+}
+.addToMapBtn:hover { opacity: 0.85; }
+
+.canvasWrap {
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.svg {
+  display: block;
+  min-width: 1400px;
+}
+
+/* Note panel */
+.notePanel {
+  position: absolute;
+  width: 246px;
+  background: #8D8D8D;
+  border-radius: 0 36px 36px 36px;
+  padding: 20px;
+  z-index: 10;
+  animation: slideIn 0.2s ease;
+  transform-origin: top left;
+}
+
+.notePanelRight {
+  border-radius: 0 36px 36px 36px;
+  transform-origin: top left;
+}
+
+.notePanelLeft {
+  border-radius: 36px 0 36px 36px;
+  transform-origin: top right;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.notePanelTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notePanelDot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid white;
+  flex-shrink: 0;
+}
+
+.notePanelSubtitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+  font-family: var(--font);
+  line-height: 1.2;
+}
+
+.notePanelTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  font-family: var(--font);
+  line-height: 1.2;
+}
+
+.notePanelDivider {
+  height: 1px;
+  background: rgba(255,255,255,0.4);
+  margin: 12px 0;
+}
+
+.notePanelText {
+  font-size: 12px;
+  color: white;
+  font-family: var(--font);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.notePanelInputRow {
+  display: flex;
+  align-items: center;
+  background: #D9D9D9;
+  border-radius: 12px;
+  padding: 8px 12px;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.notePanelInput {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 12px;
+  font-family: var(--font);
+  color: #252525;
+}
+
+.notePanelInput::placeholder { color: #808080; }
+
+.notePanelSubmit {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+/* Connection type picker */
+.connectionPicker {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  z-index: 100;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.15);
+  min-width: 280px;
+}
+
+.connectionPickerTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: #252525;
+  font-family: var(--font);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.connectionTypeBtn {
+  display: block;
+  width: 100%;
+  background: #ECECEC;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  font-family: var(--font);
+  font-weight: 500;
+  color: #252525;
+  cursor: pointer;
+  margin-bottom: 8px;
+  text-align: left;
+  transition: background 0.15s;
+}
+.connectionTypeBtn:hover { background: #252525; color: #ECECEC; }
+
+.connectionCancel {
+  display: block;
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(37,37,37,0.2);
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-family: var(--font);
+  color: #808080;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: border-color 0.15s;
+}
+.connectionCancel:hover { border-color: #252525; color: #252525; }
+.connectHint {
+  font-size: 16px;
+  font-family: var(--font);
+  color: #808080;
+}
+
+.connectionTypeBtnActive {
+  background: #252525 !important;
+  color: #ECECEC !important;
+}
+.editBtn {
+  background: transparent;
+  border: 1.5px solid #252525;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 20px;
+  font-family: var(--font);
+  font-weight: 700;
+  color: #252525;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.editBtn:hover { background: #252525; color: #ECECEC; }
+
+.editDoneBtn {
+  background: #2C6DFF;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 20px;
+  font-family: var(--font);
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.editDoneBtn:hover { opacity: 0.85; }
+
+.segmentPicker {
+  position: absolute;
+  background: #252525;
+  border-radius: 20px;
+  padding: 12px 16px;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+}
+
+.segmentPickerDots {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.segmentPickerDot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.segmentPickerDot:hover {
+  transform: scale(1.2);
+  border-color: white;
+}
+
+.segmentPickerLabel {
+  font-size: 12px;
+  font-family: var(--font);
+  color: #ECECEC;
+  text-align: center;
+  min-height: 16px;
+}
+.editBtn {
+  background: transparent;
+  border: 1.5px solid #252525;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 20px;
+  font-family: var(--font);
+  font-weight: 700;
+  color: #252525;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.editBtn:hover { background: #252525; color: #ECECEC; }
+
+.editDoneBtn {
+  background: #2C6DFF;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 20px;
+  font-family: var(--font);
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.editDoneBtn:hover { opacity: 0.85; }
+
+.segmentPicker {
+  position: absolute;
+  background: #252525;
+  border-radius: 20px;
+  padding: 12px 16px 8px;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+}
+
+.segmentPickerDots {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.segmentPickerDot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.segmentPickerDot:hover {
+  transform: scale(1.25);
+  border-color: white;
+}
+
+.segmentPickerLabel {
+  font-size: 12px;
+  font-family: var(--font);
+  color: #ECECEC;
+  text-align: center;
+  min-height: 16px;
+}
+
+.connectHint {
+  font-size: 16px;
+  font-family: var(--font);
+  color: #808080;
+}
+
+.connectionTypeBtnActive {
+  background: #252525 !important;
+  color: #ECECEC !important;
+}
+.rescanBtn {
+  background: transparent;
+  border: 1.5px solid #252525;
+  border-radius: 24px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-family: var(--font);
+  font-weight: 500;
+  color: #252525;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.rescanBtn:hover { background: #252525; color: #ECECEC; }
+
+.rescanBtn {
+  background: transparent;
+  border: 1.5px solid #252525;
+  border-radius: 24px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-family: var(--font);
+  font-weight: 500;
+  color: #252525;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.rescanBtn:hover { background: #252525; color: #ECECEC; }

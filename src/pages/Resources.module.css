@@ -1,0 +1,48 @@
+.page { min-height: 100vh; }
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 60px 60px;
+}
+
+.title {
+  font-size: 70px;
+  font-weight: 400;
+  color: #0D76FF;
+  line-height: 70px;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  border: 2px solid #252525;
+  border-radius: 23px;
+  padding: 32px;
+  min-height: 443px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.card:hover { background: rgba(37,37,37,0.04); }
+
+.cardTitle {
+  font-size: 40px;
+  font-weight: 700;
+  color: #252525;
+  line-height: 1.1;
+}
+
+.cardDesc {
+  font-size: 30px;
+  font-weight: 400;
+  color: #252525;
+  line-height: 1.4;
+}

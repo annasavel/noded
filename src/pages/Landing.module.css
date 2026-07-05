@@ -1,0 +1,127 @@
+.page {
+  min-height: 100vh;
+  background: #D9D9D9;
+  overflow: hidden;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  height: 90px;
+}
+
+.navLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wordmark {
+  font-size: 36px;
+  font-weight: 600;
+  color: #252525;
+  font-family: var(--font);
+  letter-spacing: -1px;
+}
+
+.navCenter {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.navLink {
+  font-size: 20px;
+  font-weight: 400;
+  color: #252525;
+  font-family: var(--font);
+  cursor: pointer;
+}
+.navLink:hover { opacity: 0.6; }
+
+.navRight {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.signIn {
+  background: transparent;
+  border: 1px solid #252525;
+  border-radius: 9px;
+  padding: 10px 24px;
+  font-size: 20px;
+  font-family: var(--font);
+  color: #252525;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.signIn:hover { background: #252525; color: #ECECEC; }
+
+.getStartedDark {
+  background: #252525;
+  border: 1px solid #252525;
+  border-radius: 9px;
+  padding: 10px 24px;
+  font-size: 20px;
+  font-family: var(--font);
+  color: #E7E7E7;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.getStartedDark:hover { opacity: 0.85; }
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 40px 60px 0;
+  min-height: calc(100vh - 90px);
+}
+
+.heroLeft {
+  flex: 0 0 50%;
+  padding-top: 20px;
+}
+
+.headline {
+  font-size: 80px;
+  font-weight: 700;
+  color: #252525;
+  line-height: 1.0;
+  letter-spacing: -2px;
+  margin-bottom: 32px;
+  font-family: var(--font);
+  max-width: 680px;
+}
+
+.blue { color: #0D76FF; }
+
+.sub {
+  font-size: 32px;
+  font-weight: 500;
+  color: #252525;
+  line-height: 1.4;
+  max-width: 640px;
+  margin-bottom: 48px;
+  font-family: var(--font);
+}
+
+.getStartedBlue {
+  background: #0D76FF;
+  border: 1px solid #0D76FF;
+  border-radius: 9px;
+  padding: 12px 28px;
+  font-size: 20px;
+  font-family: var(--font);
+  color: #E7E7E7;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.getStartedBlue:hover { opacity: 0.85; }
+
+.heroRight {
+  flex: 0 0 50%;
+  height: 740px;
+}
