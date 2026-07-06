@@ -3,17 +3,17 @@
   background: #D9D9D9;
   display: flex;
   flex-direction: column;
-  padding: 40px 60px 60px;
+  padding: 32px 60px 48px;
   box-sizing: border-box;
   font-family: 'Satoshi', sans-serif;
 }
 
-/* Header */
-.header {
+/* Top bar */
+.topBar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 48px;
+  margin-bottom: 40px;
 }
 
 .logo {
@@ -23,25 +23,25 @@
 }
 
 .wordmark {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
   color: #252525;
   letter-spacing: -0.5px;
 }
 
-.headerRight {
+.topRight {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
 }
 
 .newBriefHint {
-  font-size: 15px;
+  font-size: 14px;
   color: #252525;
-  opacity: 0.6;
-  max-width: 200px;
-  line-height: 1.4;
+  opacity: 0.5;
   text-align: right;
+  max-width: 180px;
+  line-height: 1.4;
 }
 
 .newBriefBtn {
@@ -50,7 +50,7 @@
   border: none;
   border-radius: 100px;
   padding: 14px 32px;
-  font-size: 22px;
+  font-size: 20px;
   font-family: 'Satoshi', sans-serif;
   font-weight: 700;
   cursor: pointer;
@@ -65,7 +65,6 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  justify-content: center;
 }
 
 .fadeIn {
@@ -76,29 +75,37 @@
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(12px); }
+  from { opacity: 0; transform: translateY(10px); }
   to   { opacity: 1; transform: translateY(0); }
 }
 @keyframes fadeOut {
   from { opacity: 1; transform: translateY(0); }
-  to   { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 0; transform: translateY(-10px); }
 }
 
-.topic {
-  font-size: 64px;
+/* Topic pill */
+.topicPill {
+  display: inline-block;
+  border: 2px solid #252525;
+  border-radius: 100px;
+  padding: 10px 24px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #252525;
+  font-family: 'Satoshi', sans-serif;
+  margin-bottom: 20px;
+  align-self: flex-start;
+}
+
+/* Question */
+.question {
+  font-size: 48px;
   font-weight: 400;
   color: #0D76FF;
-  line-height: 1.1;
-  margin-bottom: 12px;
-  letter-spacing: -1px;
-}
-
-.subtitle {
-  font-size: 36px;
-  font-weight: 700;
-  color: #252525;
-  margin-bottom: 48px;
-  line-height: 1.2;
+  line-height: 1.15;
+  margin-bottom: 36px;
+  max-width: 1100px;
+  font-family: 'Satoshi', sans-serif;
 }
 
 /* Cards */
@@ -106,6 +113,7 @@
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 16px;
+  margin-bottom: 32px;
 }
 
 .card {
@@ -115,8 +123,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0;
-  min-height: 260px;
+  min-height: 280px;
 }
 
 .cardNum {
@@ -160,15 +167,20 @@
   justify-content: center;
   margin-bottom: 8px;
   height: 48px;
-  transform: scale(1.4);
-  transform-origin: center;
 }
 
 .cardType {
-  font-size: 18px;
+  font-size: 14px;
   font-weight: 400;
   color: #E7E7E7;
   opacity: 0.7;
   font-family: 'Satoshi', sans-serif;
-  margin-top: 8px;
+}
+
+/* Instructions */
+.instructions {
+  font-size: 36px;
+  font-weight: 700;
+  color: #252525;
+  font-family: 'Satoshi', sans-serif;
 }

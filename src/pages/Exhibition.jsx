@@ -4,50 +4,98 @@ import styles from './Exhibition.module.css'
 const BRIEFS = [
   {
     id: 1,
-    topic: "Let's connect history!",
-    subtitle: "Map out your nodes and visualise their impact.",
+    topic: "The British Industrial Revolution",
+    question: "As industry reorganised how people worked, who gained control and who lost it?",
     nodes: [
-      { num: 1, title: 'Steam Engine',      year: '1764',      type: 'Artefact', icon: 'artefact' },
-      { num: 2, title: 'Trade Unions',      year: '1799',      type: 'Concept',  icon: 'concept'  },
-      { num: 3, title: 'James Watt',        year: '1736',      type: 'Person',   icon: 'person'   },
-      { num: 4, title: 'Urbanisation',      year: '1760s',     type: 'Concept',  icon: 'concept'  },
+      { num: 1, title: 'Steam Engine',      year: '1765',      type: 'Artefact', icon: 'artefact' },
+      { num: 2, title: 'Trade Unions',      year: '1824',      type: 'Concept',  icon: 'concept'  },
+      { num: 3, title: 'Friedrich Engels',  year: '1820–1895', type: 'Person',   icon: 'person'   },
+      { num: 4, title: 'Urbanisation',      year: '1750s–',    type: 'Concept',  icon: 'concept'  },
       { num: 5, title: 'The Luddite Riots', year: '1811–1816', type: 'Event',    icon: 'event'    },
     ]
   },
   {
     id: 2,
-    topic: "What started World War One?",
-    subtitle: "Map out your nodes and visualise their impact.",
+    topic: "The French Revolution",
+    question: "When people lose faith in the institutions meant to represent them, what comes next?",
     nodes: [
-      { num: 1, title: 'Assassination of Franz Ferdinand', year: '1914',  type: 'Event',   icon: 'event'    },
-      { num: 2, title: 'Alliance System',                  year: '1900s', type: 'Concept', icon: 'concept'  },
-      { num: 3, title: 'Nationalism',                      year: '1800s', type: 'Concept', icon: 'concept'  },
-      { num: 4, title: 'The Arms Race',                    year: '1890s', type: 'Event',   icon: 'event'    },
-      { num: 5, title: 'Kaiser Wilhelm II',                year: '1859',  type: 'Person',  icon: 'person'   },
+      { num: 1, title: 'Storming of the Bastille', year: '1789',      type: 'Event',    icon: 'event'    },
+      { num: 2, title: 'The Social Contract',      year: '1762',      type: 'Artefact', icon: 'artefact' },
+      { num: 3, title: 'The Guillotine',            year: '1792',      type: 'Artefact', icon: 'artefact' },
+      { num: 4, title: 'Secular State',             year: '1790s',     type: 'Concept',  icon: 'concept'  },
+      { num: 5, title: 'Louis XVI',                 year: '1754–1793', type: 'Person',   icon: 'person'   },
     ]
   },
   {
     id: 3,
-    topic: "How did the Roman Empire fall?",
-    subtitle: "Map out your nodes and visualise their impact.",
+    topic: "The Enlightenment",
+    question: "If reason could explain the natural world, what did that mean for God, kings, and tradition?",
     nodes: [
-      { num: 1, title: 'Barbarian Invasions',  year: '376 AD',  type: 'Event',    icon: 'event'    },
-      { num: 2, title: 'Economic Crisis',      year: '200s AD', type: 'Concept',  icon: 'concept'  },
-      { num: 3, title: 'Julius Caesar',        year: '100 BC',  type: 'Person',   icon: 'person'   },
-      { num: 4, title: 'The Colosseum',        year: '80 AD',   type: 'Artefact', icon: 'artefact' },
-      { num: 5, title: 'Political Corruption', year: '300s AD', type: 'Concept',  icon: 'concept'  },
+      { num: 1, title: 'Rationalism',             year: '1600s–1700s', type: 'Concept',  icon: 'concept'  },
+      { num: 2, title: 'Voltaire',                year: '1694–1778',   type: 'Person',   icon: 'person'   },
+      { num: 3, title: 'The Encyclopédie',        year: '1751',        type: 'Artefact', icon: 'artefact' },
+      { num: 4, title: 'The American Revolution', year: '1765–1783',   type: 'Event',    icon: 'event'    },
+      { num: 5, title: 'Sir Isaac Newton',        year: '1643–1727',   type: 'Person',   icon: 'person'   },
     ]
   },
   {
     id: 4,
-    topic: "What drove the Civil Rights Movement?",
-    subtitle: "Map out your nodes and visualise their impact.",
+    topic: "The Interwar Years",
+    question: "When does a society start accepting political ideas it would once have rejected?",
     nodes: [
-      { num: 1, title: 'Rosa Parks',          year: '1955', type: 'Person',   icon: 'person'   },
-      { num: 2, title: 'Segregation Laws',    year: '1876', type: 'Concept',  icon: 'concept'  },
-      { num: 3, title: 'March on Washington', year: '1963', type: 'Event',    icon: 'event'    },
-      { num: 4, title: 'Martin Luther King',  year: '1929', type: 'Person',   icon: 'person'   },
-      { num: 5, title: '"I Have a Dream"',    year: '1963', type: 'Artefact', icon: 'artefact' },
+      { num: 1, title: 'Treaty of Versailles',  year: '1919',        type: 'Artefact', icon: 'artefact' },
+      { num: 2, title: 'The Wall Street Crash', year: '1929',        type: 'Event',    icon: 'event'    },
+      { num: 3, title: 'Appeasement',           year: '1930s',       type: 'Concept',  icon: 'concept'  },
+      { num: 4, title: 'League of Nations',     year: '1920',        type: 'Artefact', icon: 'artefact' },
+      { num: 5, title: 'Authoritarianism',      year: '1920s–1930s', type: 'Concept',  icon: 'concept'  },
+    ]
+  },
+  {
+    id: 5,
+    topic: "The Interwar Years",
+    question: "How did states use everyday culture — sport, design, fear — to reshape what people believed?",
+    nodes: [
+      { num: 1, title: 'Olympic Games Berlin', year: '1936',        type: 'Event',    icon: 'event'    },
+      { num: 2, title: 'Volkswagen Beetle',    year: '1938',        type: 'Artefact', icon: 'artefact' },
+      { num: 3, title: 'Totalitarian State',   year: '1930s',       type: 'Concept',  icon: 'concept'  },
+      { num: 4, title: 'The Gestapo',          year: '1933',        type: 'Artefact', icon: 'artefact' },
+      { num: 5, title: 'The Depression',       year: '1929–1939',   type: 'Event',    icon: 'event'    },
+    ]
+  },
+  {
+    id: 6,
+    topic: "World War One",
+    question: "Could the First World War have been stopped — or was the system already set up to explode?",
+    nodes: [
+      { num: 1, title: 'The Alliances',              year: '1879–1907',  type: 'Concept',  icon: 'concept'  },
+      { num: 2, title: 'Archduke Franz Ferdinand',   year: '1863–1914',  type: 'Person',   icon: 'person'   },
+      { num: 3, title: 'The Arms Race',              year: '1890s–1914', type: 'Event',    icon: 'event'    },
+      { num: 4, title: 'The July Crisis',            year: '1914',       type: 'Event',    icon: 'event'    },
+      { num: 5, title: 'HMS Dreadnought',            year: '1906',       type: 'Artefact', icon: 'artefact' },
+    ]
+  },
+  {
+    id: 7,
+    topic: "World War Two",
+    question: "When total war reached the home front, how did ordinary civilian life become part of the war effort?",
+    nodes: [
+      { num: 1, title: 'Rosie the Riveter',  year: '1943',       type: 'Artefact', icon: 'artefact' },
+      { num: 2, title: 'Total War',          year: '1939–1945',  type: 'Concept',  icon: 'concept'  },
+      { num: 3, title: 'Rationing Coupons',  year: '1940',       type: 'Artefact', icon: 'artefact' },
+      { num: 4, title: 'Propaganda Posters', year: '1939–1945',  type: 'Artefact', icon: 'artefact' },
+      { num: 5, title: '"Dig for Victory"',  year: '1939',       type: 'Event',    icon: 'event'    },
+    ]
+  },
+  {
+    id: 8,
+    topic: "The Cold War",
+    question: "When two superpowers can't go to war directly, how does the conflict play out?",
+    nodes: [
+      { num: 1, title: 'Sputnik',                year: '1957',       type: 'Artefact', icon: 'artefact' },
+      { num: 2, title: 'Cuban Missile Crisis',   year: '1962',       type: 'Event',    icon: 'event'    },
+      { num: 3, title: 'Containment',            year: '1947',       type: 'Concept',  icon: 'concept'  },
+      { num: 4, title: 'John F. Kennedy',        year: '1917–1963',  type: 'Person',   icon: 'person'   },
+      { num: 5, title: 'The Berlin Wall',        year: '1961–1989',  type: 'Artefact', icon: 'artefact' },
     ]
   },
 ]
@@ -110,22 +158,23 @@ const NodeIcon = ({ type }) => {
 }
 
 export default function Exhibition() {
-  const [currentBrief, setCurrentBrief] = useState(BRIEFS[0])
+  const [currentIndex, setCurrentIndex] = useState(0)
   const [animating, setAnimating] = useState(false)
 
   const newBrief = () => {
     if (animating) return
     setAnimating(true)
     setTimeout(() => {
-      const others = BRIEFS.filter(b => b.id !== currentBrief.id)
-      setCurrentBrief(others[Math.floor(Math.random() * others.length)])
+      setCurrentIndex(prev => (prev + 1) % BRIEFS.length)
       setAnimating(false)
     }, 300)
   }
 
+  const currentBrief = BRIEFS[currentIndex]
+
   return (
     <div className={styles.page}>
-      <div className={styles.header}>
+      <div className={styles.topBar}>
         <div className={styles.logo}>
           <svg width="36" height="27" viewBox="0 0 66 49" fill="none">
             <path d="M12.7285 47C12.7285 48.1046 13.6239 49 14.7285 49C15.8331 49 16.7285 48.1046 16.7285 47L14.7285 47L12.7285 47ZM16.1427 19.5858C15.3617 18.8047 14.0954 18.8047 13.3143 19.5858L0.586382 32.3137C-0.194667 33.0948 -0.194667 34.3611 0.586382 35.1421C1.36743 35.9232 2.63376 35.9232 3.41481 35.1421L14.7285 23.8284L26.0422 35.1421C26.8233 35.9232 28.0896 35.9232 28.8707 35.1421C29.6517 34.3611 29.6517 33.0948 28.8707 32.3137L16.1427 19.5858ZM14.7285 47L16.7285 47L16.7285 21L14.7285 21L12.7285 21L12.7285 47L14.7285 47Z" fill="#252525"/>
@@ -137,17 +186,15 @@ export default function Exhibition() {
           </svg>
           <span className={styles.wordmark}>noded</span>
         </div>
-        <div className={styles.headerRight}>
+        <div className={styles.topRight}>
           <span className={styles.newBriefHint}>Click the button to generate a new brief.</span>
-          <button className={styles.newBriefBtn} onClick={newBrief}>
-            New brief
-          </button>
+          <button className={styles.newBriefBtn} onClick={newBrief}>New brief</button>
         </div>
       </div>
 
       <div className={`${styles.content} ${animating ? styles.fadeOut : styles.fadeIn}`}>
-        <div className={styles.topic}>{currentBrief.topic}</div>
-        <div className={styles.subtitle}>{currentBrief.subtitle}</div>
+        <div className={styles.topicPill}>{currentBrief.topic}</div>
+        <div className={styles.question}>{currentBrief.question}</div>
         <div className={styles.cards}>
           {currentBrief.nodes.map(node => (
             <div key={node.num} className={styles.card}>
@@ -161,6 +208,9 @@ export default function Exhibition() {
               <div className={styles.cardType}>{node.type}</div>
             </div>
           ))}
+        </div>
+        <div className={styles.instructions}>
+          Map out your nodes and visualise their impact.
         </div>
       </div>
     </div>
